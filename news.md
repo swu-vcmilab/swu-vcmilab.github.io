@@ -20,36 +20,6 @@ title: "NEWS"
 
 <div class="carousel" style="--ar:1.416;margin-top:16px" markdown="1">
 
-![](assets/img/news/36.png)
-![](assets/img/news/37.jpeg)
-![](assets/img/news/38.jpeg)
-
-</div>
-
-</div>
-
-<div class="col" style="--w:56.46%;--ml:1.87%" markdown="1">
-
-## RSNA 2026 참가 후기 @Chicago, US
-{: style="line-height:35.11px;margin-top:28px"}
-
-
-2026년 11월, VCMI 연구실은 미국 시카고에서 개최된 북미영상의학회(RSNA 2026)에 참가하여 최신 의료 영상 및 인공지능 연구 동향을 확인하고 국제 연구진과의 학술 교류를 진행했다.
-
-RSNA(Radiological Society of North America)는 전 세계 영상의학 분야에서 가장 권위 있고 규모가 큰 국제 학술대회로, 최첨단 의료영상 기술과 AI 기반 진단 및 예후 예측 연구가 활발히 발표되는 자리이다.
-
-연구팀은 이번 학회 참가를 통해 글로벌 의료 AI 기술 흐름을 파악하고 다양한 연구자들과 소통하며 뜻깊은 연구 교류의 시간을 가졌다.
-
-</div>
-
-</div>
-
-<div class="row cols-2" style="--pb:15.72px;--h:414px" markdown="1">
-
-<div class="col" style="--w:39.79%;--ml:0.94%" markdown="1">
-
-<div class="carousel" style="--ar:1.416;margin-top:16px" markdown="1">
-
 ![](assets/img/news/01.jpg)
 ![](assets/img/news/02.jpg)
 
