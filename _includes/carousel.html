@@ -1,0 +1,35 @@
+<script>
+/* 원본 Google 사이트처럼: 사진 한 장씩, 마우스를 올리면 좌우 화살표, 아래 점. 끝에서 처음으로 돈다. */
+(function () {
+  var hdr = document.querySelector('header');
+  function onScroll() { hdr.classList.toggle('scrolled', window.scrollY > 0); }
+  window.addEventListener('scroll', onScroll); onScroll();
+  var P = {prev: 'M30.83 32.67l-9.17-9.17 9.17-9.17L28 11.5l-12 12 12 12z', next: 'M17.17 32.92l9.17-9.17-9.17-9.17L20 11.75l12 12-12 12z'};
+  document.querySelectorAll('.carousel').forEach(function (c) {
+    var box = c.querySelector('p'); if (!box) return;
+    var imgs = [].slice.call(box.querySelectorAll('img')); if (!imgs.length) return;
+    var k = 0, dots = document.createElement('div'), cap = document.createElement('div');
+    cap.className = 'cap'; dots.className = 'dots';
+    function show(i) {
+      k = (i + imgs.length) % imgs.length;
+      imgs.forEach(function (im, j) { im.classList.toggle('on', j === k); });
+      [].forEach.call(dots.children, function (d, j) { d.classList.toggle('on', j === k); });
+    }
+    if (imgs.length > 1) {
+      ['prev', 'next'].forEach(function (n) {
+        var b = document.createElement('button'); b.type = 'button'; b.className = 'arrow ' + n;
+        b.setAttribute('aria-label', n === 'prev' ? '이전' : '다음');
+        b.innerHTML = '<svg viewBox="0 0 48 48"><path d="' + P[n] + '"/></svg>';
+        b.onclick = function () { show(k + (n === 'prev' ? -1 : 1)); };
+        box.appendChild(b);
+      });
+      imgs.forEach(function (im, i) {
+        var d = document.createElement('button'); d.type = 'button';
+        d.setAttribute('aria-label', (i + 1) + ' / ' + imgs.length);
+        d.onclick = function () { show(i); }; dots.appendChild(d);
+      });
+    }
+    c.appendChild(cap); c.appendChild(dots); c.classList.add('ready'); show(0);
+  });
+})();
+</script>

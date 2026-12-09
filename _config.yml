@@ -1,0 +1,8 @@
+# Jekyll 설정. GitHub Pages 에 올리면 그대로 빌드된다 (지금은 로컬 전용).
+title: "VCMI Lab."
+logo: "/assets/img/logo.png"
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false       # 줄바꿈은 CSS(white-space:pre-line)가 그대로 보여 준다 (div 안에서는 hard_wrap 이 안 먹어서)
+exclude: [_preview, README.md]

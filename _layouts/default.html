@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>{{ page.title }} | {{ site.title }}</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&family=Noto+Sans+KR:wght@400;700&family=Lato:ital,wght@0,400;0,700;1,400&family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+<header><a class="brand" href="{{ '/' | relative_url }}">{% if site.logo != "" %}<img src="{{ site.logo | relative_url }}" alt="">{% endif %}<span>{{ site.title }}</span></a>
+<nav><ul>
+{%- for item in site.data.navigation %}
+{%- assign here = false %}{% if page.url == item.url %}{% assign here = true %}{% endif %}
+<li{% if item.children.size > 0 %} class="has-sub"{% endif %}><a{% if here %} class="active"{% endif %} href="{{ item.url | relative_url }}">{{ item.title }}</a>
+{%- if item.children.size > 0 %}<span class="chev"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6z"/></svg></span><ul>{% for c in item.children %}<li><a{% if page.url == c.url %} class="active"{% endif %} href="{{ c.url | relative_url }}">{{ c.title }}</a></li>{% endfor %}</ul>{% endif %}
+</li>
+{%- endfor %}
+</ul></nav></header>
+<main>
+{{ content }}
+</main>
+{% include footer.html %}
+{% include carousel.html %}
+</body>
+</html>

@@ -1,0 +1,117 @@
+/* 원래 Google 사이트(테마·격자)에서 잰 값. 페이지 md 의 {: style} 은 이 기본값과 다른 것만 적는다. */
+:root{--accent:#cc4331;--text:#1c1c1c;--band:#f1e1dd;--gs:"Google Sans",Arial,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--text);font-family:var(--gs);font-size:16px;line-height:1.38;font-variant-ligatures:none}
+img{max-width:100%}
+
+/* 머리글: 높이 56px, 첫 섹션 위에 겹침 (스크롤하면 띠 색) */
+header{position:fixed;top:0;left:0;right:0;z-index:20;height:56px;display:flex;align-items:center;padding:0 48px 0 16px;
+background:transparent;transition:background-color .2s,box-shadow .2s}
+header.scrolled{background:var(--band);box-shadow:0 2px 4px rgba(0,0,0,.2)}
+.brand{display:flex;align-items:center;height:56px;color:var(--text);text-decoration:none;font:400 20px/1.2 var(--gs);white-space:nowrap}
+.brand img{height:56px;width:auto;padding:8px 4px 8px 12px;display:block}
+.brand span{padding:16px 12px}
+nav{margin-left:auto;align-self:stretch;display:flex;align-items:center}
+nav>ul{list-style:none;margin:0;padding:0;display:flex;align-items:center}
+nav li{position:relative}
+nav>ul>li{display:flex;align-items:center;padding:10px 6px}
+nav a{display:block;color:var(--text);text-decoration:none;font:400 16px/30.08px var(--gs);padding:0 10px;white-space:nowrap}
+nav>ul>li>a.active{background:var(--accent);color:#f9f9f9}
+nav>ul>li>a:not(.active):hover{color:rgba(28,28,28,.82)}
+nav li.has-sub>a::after{content:none}
+nav .chev{width:23px;height:30px;padding:0;display:flex;align-items:center;justify-content:center;color:var(--text)}
+nav .chev svg{width:24px;height:24px;flex:none}
+nav li ul{display:none;position:absolute;top:100%;left:6px;background:#fff;list-style:none;margin:0;padding:8px 0;min-width:200px;
+box-shadow:0 2px 2px 0 rgba(0,0,0,.14),0 3px 1px -2px rgba(0,0,0,.12),0 1px 5px 0 rgba(0,0,0,.2);z-index:30}
+nav li:hover>ul,nav li:focus-within>ul{display:block}
+nav li ul a{padding:8px 16px;line-height:24px}
+nav li ul a:hover{background:rgba(28,28,28,.06)}
+nav li ul a.active{color:var(--accent)}
+
+/* 섹션 = row: 가로 격자 1280px 안에 좌우 36px, 칸 위치(--ml)·너비(--w)는 그 안의 %. 위아래 간격은 각 줄의 margin-top. */
+body{display:flex;flex-direction:column;min-height:100vh}
+main{display:block;flex:1 0 auto}
+.row{display:flex;align-items:flex-start;padding:0 max(36px,calc(50% - 604px)) var(--pb,0);min-height:var(--h,0)}
+.row.band{background:var(--bg)}
+.row>.col{flex:0 0 var(--w,100%);max-width:var(--w,100%);margin-left:var(--ml,0);min-width:0}
+.col>*{margin:0}
+/* 한 항목 = 한 줄: div 안의 마크다운은 hard_wrap 이 안 먹어서, 줄바꿈을 CSS 로 그대로 보여 준다 */
+main p,main li,main h1,main h2,main h3,main summary{white-space:pre-line}
+.col>h1,.col>h2,.col>h3,.col>p,.col>ul,.col>ol,.col>details>summary{padding-left:8px;padding-right:8px}
+.col>details>:not(summary){margin:0}
+.col>details>h1,.col>details>h2,.col>details>h3,.col>details>p,.col>details>ul,.col>details>ol{padding-left:8px;padding-right:8px}
+h1,h2,h3{font-family:var(--gs);color:var(--accent);margin:0}
+h1{font-size:45.33px;font-weight:700;line-height:54.4px}
+h2{font-size:24px;font-weight:600;line-height:33.12px}
+h3{font-size:19px;font-weight:600;line-height:26px}
+p,ul,ol{font-size:16px;font-weight:400;line-height:22.08px;color:#000}
+li{font:inherit;color:inherit}
+strong{font-weight:700}
+a{color:var(--accent);text-decoration:underline}
+ul,ol{padding-left:48px}
+ul{list-style-type:disc}
+li+li{margin-top:var(--gap,0)}
+li::marker{font-size:inherit}
+hr{border:0;border-top:2px solid rgba(0,0,0,.15);height:0;margin:0}
+
+/* 사진: 타일 비율(--ar)로 자르고, 원본의 잘린 위치(--x,--y,--zw,--zh)를 그대로 */
+.col p.i{padding:0;position:relative;overflow:hidden;aspect-ratio:var(--ar,auto);width:var(--iw,100%)}
+.col p.i img{position:absolute;left:var(--x,0);top:var(--y,0);width:var(--zw,100%);height:var(--zh,100%);max-width:none;object-fit:cover;display:block}
+
+/* 위치값(--w·--h 등) 없이 새로 넣은 칸(봇이 추가한 기사·카드 등)도 보기 좋게: 같은 폭으로 나누고 기본 간격 */
+.row:not([style]){padding-top:16px;padding-bottom:16px}
+.row>.col:not([style*="--w"]){flex:1 1 0}
+.row>.col:not([style*="--w"])+.col:not([style*="--w"]){margin-left:20px}
+.row.cols-2>.col:not([style*="--w"]){flex:0 1 calc((100% - 20px)/2)}
+.row.cols-3>.col:not([style*="--w"]){flex:0 1 calc((100% - 40px)/3)}
+.row.cols-4>.col:not([style*="--w"]){flex:0 1 calc((100% - 60px)/4)}
+.col>:not([style]):not(:first-child):not(.carousel){margin-top:12px}
+.col>p:not(.i):not(.b)>img:only-child{display:block;width:100%;height:auto}
+
+/* 버튼 (높이 36px, 모서리 4px) */
+.col p.b{padding:0;line-height:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:36px;padding:0 12px;border:1px solid var(--accent);border-radius:4px;
+background:var(--accent);color:#f9f9f9;font:400 16px/20px var(--gs);text-decoration:none;text-align:center;max-width:100%}
+.btn.btn-line{background:transparent;color:var(--accent)}
+.btn:hover{box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15)}
+p.bfull .btn{display:flex;width:100%}
+
+/* 사진 넘기기 (화살표는 마우스를 올렸을 때만, 아래 점) */
+.carousel{position:relative}
+.carousel>p{position:relative;aspect-ratio:var(--ar,1.5);overflow:hidden;margin:0;padding:0}
+.carousel>p br{display:none}
+.carousel>p img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;display:none}
+.carousel>p img.on,.carousel:not(.ready)>p img:first-child{display:block}
+.carousel .cap{height:13px;margin-top:10px}
+.carousel .arrow{display:none;position:absolute;top:44%;width:48px;height:48px;border:0;border-radius:50%;padding:6px;
+background:rgb(32,33,36);opacity:.7;color:#fff;cursor:pointer;z-index:2;margin-top:0}
+.carousel .arrow:hover,.carousel .arrow:focus{background:#5e5e5e;box-shadow:0 1px 3px 0 rgba(60,64,67,.3),0 4px 8px 3px rgba(60,64,67,.15)}
+.carousel .arrow svg{width:36px;height:36px;fill:currentColor;display:block}
+.carousel .prev{left:10px}.carousel .next{right:10px}
+.carousel:hover .arrow,.carousel:focus-within .arrow{display:block}
+.dots{display:flex;justify-content:center;align-items:center;margin-top:10px;height:10px}
+.dots button{width:10px;height:10px;margin:0 4px;padding:0;border:0;border-radius:50%;background:#c7c7c7;cursor:pointer;transition:background-color .6s ease}
+.dots button.on{background:var(--accent)}
+
+/* 접기 (원본: 아래 줄 1px #5e5e5e, 오른쪽 화살표) */
+details.fold>summary{list-style:none;cursor:pointer;position:relative;padding:12px 48px 12px 8px;border-bottom:1px solid #5e5e5e;
+font:700 24px/33.12px var(--gs);color:var(--accent)}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold[open]>summary{margin-bottom:12px}
+details.fold[open]{padding-bottom:12px}
+details.fold>summary::after{content:"";position:absolute;right:20px;top:50%;width:10px;height:10px;margin-top:-8px;
+border-right:2px solid rgba(0,0,0,.54);border-bottom:2px solid rgba(0,0,0,.54);transform:rotate(45deg)}
+details.fold[open]>summary::after{margin-top:-2px;transform:rotate(-135deg)}
+
+/* 바닥글 */
+.site-footer p{margin:0;padding:0 8px}
+
+/* 좁은 화면: 칸을 위아래로 (원본도 768px 미만에서 한 줄씩) */
+@media (max-width:767px){
+.row{flex-direction:column;padding-left:16px;padding-right:16px}
+.row>.col{flex-basis:auto;max-width:100%;width:100%;margin-left:0}
+.row{min-height:0}
+header{padding-right:8px;overflow-x:auto}
+h1{font-size:32px;line-height:1.2}
+}
