@@ -32,6 +32,9 @@ SCI
 [2026]
 {: style="font-weight:700;margin-top:24px"}
 
+1. Hye Ryun Kim, Kyongmin Sarah Beck, Jin Hyoung Kang, and Helen Hong*, "[<span style="color:rgb(0, 0, 0)">IC-TCA-Net: a multimodal fusion framework with dimensionality transformation for two-year recurrence prediction in NSCLC</span>](https://doi.org/10.1007/s13534-026-00588-7)," <em>Biomedical Engineering Letters</em>, May 2026.
+{: style="margin-top:5.92px;padding-left:28px;--gap:5.8px"}
+
 
 {: style="margin-top:5.92px;padding-left:28px;--gap:5.8px"}
 
