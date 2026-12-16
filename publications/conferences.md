@@ -38,7 +38,7 @@ International
 4. <span style="color:rgb(64, 64, 65)">Y</span>ejin Shin , Min Jin Lee , Sung Il Hwang and Helen Hong*, "Prostate cancer aggressiveness prediction via Diffusion Autoencoderbased self-supervised representation learning from Multi-Parametric MRI", <em><span style="font-size:15.33px">SPIE Medical Imaging 2026</span></em> <em>(SPIE 2026)</em>, Feb. 2026. **<span style="color:rgb(0, 0, 255)">[Oral Presentation]</span>**
 5. Chaelin Lee, Hansang Lee, Nieun Seo, Joon Seok Lim and Helen Hong*, "Anatomy‑aware diffusion‑based detection of bowel inflamed lesions in MRE with foundation model‑based unsupervised bowel segmentation", <em><span style="font-size:15.33px">SPIE Medical Imaging 2026</span></em> <em>(SPIE 2026)</em>, Feb. 2026. **<span style="color:rgb(0, 0, 255)">[Oral Presentation]</span>**
 6. <span style="color:rgb(64, 64, 65)">Seohyun Lee, Hansang Lee, Sung Il Hwang</span> and Helen Hong*, "Primary modality‑focused hierarchical fusion for prediction of prostate cancer aggressiveness in multi‑parametric MR images", <em><span style="font-size:15.33px">SPIE Medical Imaging 2026</span></em> <em>(SPIE 2026)</em>, Feb. 2026. **<span style="color:rgb(0, 0, 255)">[Oral Presentation]</span>**
-7. Hansang Lee, Seohyun Lee, Sung Il Hwang and Helen Hong*, "HALLUCINATION-AWARE PI-RADS-STRUCTURED PSEUDO-REPORT EMBEDDINGS FOR INTERPRETABLE PROSTATE CANCER AGGRESSIVENESS PREDICTION ON BI-PARAMETRIC MRI," <em>The Scientific Assembly and Annual Meeting of Radiological Society of North America (RSNA 2026)</em>, Nov. 2026.
+
 {: style="color:#1c1c1c;margin-top:5.92px;padding-left:28px;--gap:5.84px"}
 
 [2025]
