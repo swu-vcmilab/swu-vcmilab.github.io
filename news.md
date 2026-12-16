@@ -18,28 +18,6 @@ title: "NEWS"
 
 <div class="col" style="--w:39.79%;--ml:0.94%" markdown="1">
 
-![](assets/img/news/36.jpeg)
-
-</div>
-
-<div class="col" style="--w:56.46%;--ml:1.87%" markdown="1">
-
-## RSNA 2026 참가 소식
-{: style="line-height:35.11px;margin-top:28px"}
-
-{: style="line-height:35.11px;margin-top:28px"}
-
-2026년 11월, VCMI 연구실은 미국 시카고에서 개최된 RSNA 2026에 참가하여 최신 의료 영상 및 인공지능 연구 성과를 발표하였다. 이번 학회에서는 의료 AI의 임상 적용과 파운데이션 모델을 활용한 진단 기술의 최신 동향을 파악하고, 글로벌 연구진과 활발한 학술적 교류를 진행하였다.
-{: style="font-family:'Noto Sans KR';font-size:13.33px;margin-top:23.89px"}
-
-</div>
-
-</div>
-
-<div class="row cols-2" style="--pb:15.72px;--h:414px" markdown="1">
-
-<div class="col" style="--w:39.79%;--ml:0.94%" markdown="1">
-
 <div class="carousel" style="--ar:1.416;margin-top:16px" markdown="1">
 
 ![](assets/img/news/01.jpg)
