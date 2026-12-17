@@ -141,7 +141,7 @@ Domestic
 [2026]
 {: style="font-weight:700;color:#1c1c1c;margin-top:24px"}
 
-1. 신원지, 정주립, 홍헬렌, "구조 보존을 위한 저주파 보정 기반 전립선 MRI 합성 데이터 생성," 2026년도 한국멀티미디어학회 춘계학술발표대회, 2026.
+1. Wonji Shin, Julip Jung, and Helen Hong*, "구조 보존을 위한 저주파 보정 기반 전립선 MRI 합성 데이터 생성," <em>In Proc. of the Annual Spring Conference of Korea Multi-Media Society (KMMS)</em>, 2026.
 2. Hyeonsoo Ham, Jinseo An, Joon Ho Wang, Helen Hong*, "PEFT 기반 Med-SA에서 경계 기반 프롬프트 엔지니어링을 이용한 반월상 연골 분할," In Proc. of the Annual Conference of Korean Society of Imaging Informatics in Medicine (KSIIM), 2026. **<span style="color:rgb(0, 0, 255)">[Best Paper Award]</span>**
 3. Songhyeon Kim, Minjin Lee, Helen Hong*, "3차원 비전-언어 모델을 이용한 수술 전 CT영상 기반 신세포암 ISUP Grade 예측," In Proc. of the Annual Conference of Korean Society of Imaging Informatics in Medicine (KSIIM), 2026.
 4. Seohyun Hwang, Hansang Lee, Nieun Seo, Joonseok Lim and Helen Hong*, "크론병 MRE 영상에서 MLLM 기반 제로샷 장 염증 분절 분류," In Proc. of the Annual Conference of Korean Society of Imaging Informatics in Medicine (KSIIM), 2026.
